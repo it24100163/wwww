@@ -1,0 +1,22 @@
+npm install  /  npm install dotenv
+
+Node Modules Wala Permission Wala Issue Walata :- rm -rf node_modules package-lock.json 
+
+(process Ekak Kill krnn) 
+Mokakda Process Ek blnw :- lsof -i :5003
+Eken ekna ID Eka Balagena eka denawa :- kill -9 <PID>
+
+(Git Push Karana Widiya)
+git init
+git add .
+git commit -m "File Eke Nama"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/WMT_LabTest_Project.git
+git push -u origin main(Bari unoth ilaga eka)
+git push -u origin main --force
+
+
+
+Mulinma project eka vs ekata gththa. Hadanna Thiyena, Kiyana Ewa Kara. Ilagata npm install kara. MongoDB eken Link eka gththa. Eke Password Eka Wenas Kara. hari Widiyata Damma. Port Eka Thiyena hama Thanama Wenas Kara. frontend Eketh Npm Install Krl Anthimatama npm run dev denawa.
+ Ilagata Github Eke Repo 2k Hadanawa Frontend Ekatai, Backend Ekatai. Ilagata Uda thiyena Codes Use Krl Backend, Frontend Wena Wenama Github Ekata Push Kara. 
+    Ilagata Render Ekata Gihin github Link Karan, New Gihin Web Service Gihin, Public Git Repo Gihin, Git Eke Adala link Eka Dala, Eka Hariyata Deploy Karagena, Ilagata Yanna Ona Netlify Ekata Gihin Eken Add A New Project Gihin, Github Connect Karala, Adala Repo Eka Select Karala Eken Passe Deploy Karala, Ilagata Project Configuration Gihin, Environment Variable Gihin, Add A Variable Eken Add A Single Variable Gihin, Key Ekata(Example Key) Walata Frontend Eke .env Wala VITE.... Kalla Ekata Dala, Values Thiyena Thanata Ara Render Eke Link Eka Dala Ethanama / Gahala api Kiyala Dala Create Variable Denna. Ilagata Deploys Gihin, Trigger Deploy Gihin, Deploy Project Without Cache Deela Deploy Krnn Puluwan.
